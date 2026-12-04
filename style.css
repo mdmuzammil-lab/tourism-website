@@ -1,12 +1,19 @@
 
+/* General Styling */
 * {
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
+    padding: 0;
     font-family: Arial, sans-serif;
     background-color: #fff8f0;
+    color: #333;
     text-align: center;
 }
 
@@ -14,66 +21,113 @@ body {
 header {
     background-color: #138808;
     color: white;
-    padding: 20px;
+    padding: 25px 15px;
 }
 
 header h1 {
-    font-size: 35px;
-    margin: 10px;
+    margin: 0;
+    font-size: 36px;
 }
 
 header p {
+    margin-top: 10px;
     font-size: 18px;
 }
 
-/* Navigation */
+/* Navigation Bar */
 nav {
     background-color: #ff9933;
     padding: 15px;
 }
 
 nav a {
+    display: inline-block;
     color: white;
     text-decoration: none;
-    margin: 12px;
     font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #333;
 }
 
 /* Sections */
 section {
-    padding: 25px 15px;
+    padding: 30px 15px;
 }
 
-h2 {
+section h2 {
     color: #138808;
+    font-size: 28px;
 }
 
-/* Tourist Cards */
+/* Welcome Section */
+.welcome {
+    background-color: #fff1dc;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Tourist Places Container */
 .places {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
     gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
+/* Tourist Cards */
 .card {
-    background-color: white;
     width: 280px;
-    padding: 12px;
+    max-width: 100%;
+    background-color: white;
     border-radius: 10px;
-    box-shadow: 0 2px 8px #cccccc;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    padding-bottom: 15px;
 }
 
+/* FIXED IMAGE SIZE */
 .card img {
     display: block;
     width: 100%;
     height: 180px;
     object-fit: cover;
-    border-radius: 8px;
+    object-position: center;
 }
 
 .card h3 {
     color: #ff9933;
+    font-size: 22px;
+    margin: 15px 5px 8px;
+}
+
+.card p {
+    font-size: 16px;
+    margin: 8px;
+}
+
+/* About Section */
+.about {
+    background-color: #fff1dc;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Contact Section */
+.contact p {
+    font-size: 17px;
 }
 
 /* Footer */
@@ -83,19 +137,41 @@ footer {
     padding: 15px;
 }
 
-/* Mobile Responsive */
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 8px;
-    }
+footer p {
+    margin: 5px;
+}
 
-    .card {
-        width: 100%;
-        max-width: 320px;
-    }
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
 
     header h1 {
         font-size: 28px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    .places {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 280px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
     }
 }
