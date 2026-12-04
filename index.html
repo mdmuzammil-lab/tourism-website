@@ -3,268 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Explore India Tourism</title>
+<title>Explore India</title>
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/854/854878.png">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f0f8f8;
-    color: #183746;
-}
-
-/* HEADER */
-header {
-    background: linear-gradient(120deg, #063b4c, #087e8b);
-    color: white;
-    text-align: center;
-    padding: 14px;
-}
-
-header h1 {
-    font-size: 30px;
-    letter-spacing: 2px;
-    color: #ffd166;
-}
-
-header p {
-    font-size: 13px;
-    margin-top: 5px;
-}
-
-/* NAVIGATION */
-nav {
-    background: #052f40;
-    text-align: center;
-    padding: 10px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 18px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffd166;
-}
-
-/* HERO */
-.hero {
-    background: linear-gradient(
-        120deg,
-        #0a6675,
-        #17a2a4
-    );
-    color: white;
-    text-align: center;
-    padding: 22px 10px;
-}
-
-.hero h2 {
-    font-size: 25px;
-    color: #ffd166;
-    margin-bottom: 8px;
-}
-
-.hero p {
-    font-size: 14px;
-}
-
-/* DESTINATIONS */
-.destinations {
-    padding: 15px 20px;
-    text-align: center;
-}
-
-.destinations h2 {
-    color: #087e8b;
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.places {
-    display: flex;
-    justify-content: center;
-    gap: 18px;
-}
-
-.card {
-    width: 250px;
-    background: white;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 3px 10px #b5d4d8;
-    border-bottom: 4px solid #ffd166;
-}
-
-.card img {
-    width: 100%;
-    height: 130px;
-    object-fit: cover;
-    display: block;
-}
-
-.card h3 {
-    color: #087e8b;
-    font-size: 17px;
-    margin: 9px 0 5px;
-}
-
-.card p {
-    font-size: 12px;
-    padding: 0 5px 10px;
-}
-
-/* ABOUT */
-.about {
-    background: #dceff0;
-    text-align: center;
-    padding: 12px 20px;
-}
-
-.about h2 {
-    color: #087e8b;
-    font-size: 19px;
-    margin-bottom: 6px;
-}
-
-.about p {
-    font-size: 12px;
-    line-height: 1.5;
-}
-
-/* CONTACT */
-.contact {
-    text-align: center;
-    padding: 10px;
-}
-
-.contact h2 {
-    color: #087e8b;
-    font-size: 18px;
-    margin-bottom: 5px;
-}
-
-.contact p {
-    font-size: 12px;
-}
-
-/* FOOTER */
-footer {
-    background: #052f40;
-    color: #ffd166;
-    text-align: center;
-    padding: 10px;
-    font-size: 12px;
-}
-
-/* SMALL SCREEN */
-@media (max-width: 650px) {
-    nav a {
-        margin: 0 7px;
-        font-size: 11px;
-    }
-
-    .places {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .card {
-        width: 90%;
-        max-width: 300px;
-    }
-
-    .card img {
-        height: 150px;
-    }
-}
+body { margin:0; font-family:Arial; background:#fff4e6; }
+header { background:#075e54; color:white; text-align:center; padding:20px; }
+nav { background:#003d36; text-align:center; padding:12px; }
+nav a { color:white; margin:12px; text-decoration:none; }
+main { text-align:center; padding:20px; }
+img { width:90%; height:180px; object-fit:cover; border-radius:10px; }
+footer { background:#075e54; color:white; text-align:center; padding:10px; }
 </style>
 </head>
 
 <body>
-
 <header>
-    <h1>EXPLORE INDIA</h1>
-    <p>Discover the Colors, Culture & Beauty of India</p>
+<h1>Explore India</h1>
+<p>Discover Beautiful Places</p>
 </header>
 
 <nav>
-    <a href="#home">HOME</a>
-    <a href="#places">DESTINATIONS</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
+<a href="#">Home</a>
+<a href="#">Places</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
 </nav>
 
-<section class="hero" id="home">
-    <h2>Welcome to Incredible India</h2>
-    <p>Explore amazing destinations and create unforgettable memories.</p>
-</section>
-
-<section class="destinations" id="places">
-    <h2>Popular Tourist Destinations</h2>
-
-    <div class="places">
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=500&q=80"
-            alt="Taj Mahal">
-
-            <h3>Taj Mahal</h3>
-            <p>Agra, Uttar Pradesh</p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=500&q=80"
-            alt="Jaipur">
-
-            <h3>Pink City Jaipur</h3>
-            <p>Rajasthan, India</p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=500&q=80"
-            alt="Kerala">
-
-            <h3>Beautiful Kerala</h3>
-            <p>God's Own Country</p>
-        </div>
-
-    </div>
-</section>
-
-<section class="about" id="about">
-    <h2>About India Tourism</h2>
-    <p>
-        India is a beautiful country known for its rich culture,
-        historical monuments, traditions and natural landscapes.
-        Explore the beauty of India with us!
-    </p>
-</section>
-
-<section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Email: tourism@example.com</p>
-</section>
+<main>
+<h2>Welcome to India Tourism!</h2>
+<p>Explore India's amazing destinations.</p>
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+<h3>Visit Taj Mahal</h3>
+<p>Experience the beauty of India.</p>
+</main>
 
 <footer>
-    <p>© 2025 Explore India Tourism | All Rights Reserved</p>
+<p>© 2025 India Tourism. All rights reserved.</p>
 </footer>
-
 </body>
 </html>
